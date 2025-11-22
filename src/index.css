@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body {
+  background-color: #0a192f;
+  /* navy-900 */
+  color: #cbd5e1;
+  /* slate-300 */
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(17, 34, 64, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(to right, #64ffda, #cbd5e1);
+  }
+}
