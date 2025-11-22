@@ -5,8 +5,18 @@ import { BadgeCheck } from 'lucide-react';
 const Certifications = () => {
     const certifications = [
         {
+            title: 'Certificate of completion - Intro to NLP',
+            issuer: 'Learn365',
+            date: 'Issued Nov 2025',
+        },
+        {
             title: 'Certificate of completion - Intro to AI',
             issuer: 'Learn365',
+            date: 'Issued Nov 2025',
+        },
+        {
+            title: 'Google Agentic AI',
+            issuer: 'Kaggle',
             date: 'Issued Nov 2025',
         },
         {

@@ -8,9 +8,9 @@ export default {
     extend: {
       colors: {
         navy: {
-          900: '#0a192f', // Deep Navy
-          800: '#112240',
-          700: '#233554',
+          900: '#000000', // Pure Black
+          800: '#0a0a0a', // Very Dark Gray
+          700: '#171717', // Dark Gray
         },
         slate: {
           900: '#0f172a',

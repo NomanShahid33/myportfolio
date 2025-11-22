@@ -1,17 +1,17 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Download } from 'lucide-react';
-import profileImg from '../assets/profile.jpg';
+import { TypeAnimation } from 'react-type-animation';
 
 const Hero = () => {
     return (
-        <section className="min-h-[90vh] flex flex-col md:flex-row items-center justify-center gap-10 py-20">
+        <section id="about" className="min-h-[90vh] flex flex-col md:flex-row items-center justify-center gap-10 py-20">
             <div className="flex-1 space-y-6">
                 <motion.p
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
-                    className="text-teal-400 font-mono"
+                    className="text-teal-400 font-mono text-lg"
                 >
                     Hi, my name is
                 </motion.p>
@@ -23,14 +23,28 @@ const Hero = () => {
                 >
                     Noman Shahid.
                 </motion.h1>
-                <motion.h2
+                <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.2 }}
-                    className="text-2xl md:text-4xl font-bold text-slate-400"
+                    className="text-2xl md:text-4xl font-bold text-slate-400 h-20 md:h-auto"
                 >
-                    Bachelors in Artificial Intelligence.
-                </motion.h2>
+                    <TypeAnimation
+                        sequence={[
+                            'Bachelors in Artificial Intelligence.',
+                            1000,
+                            'Machine Learning Enthusiast.',
+                            1000,
+                            'Deep Learning Specialist.',
+                            1000,
+                            'Python Developer.',
+                            1000,
+                        ]}
+                        wrapper="span"
+                        speed={50}
+                        repeat={Infinity}
+                    />
+                </motion.div>
                 <motion.p
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -71,7 +85,7 @@ const Hero = () => {
                     <div className="absolute inset-0 border-2 border-teal-400 rounded-lg translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
                     <div className="absolute inset-0 bg-navy-700 rounded-lg overflow-hidden glass-card">
                         <img
-                            src={profileImg}
+                            src="/new.png"
                             alt="Noman Shahid"
                             className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0"
                         />

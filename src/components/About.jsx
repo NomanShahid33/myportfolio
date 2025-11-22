@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import profileImg from '../assets/profile.jpg';
+import profileImg from '../assets/newpng.png';
 
 const About = () => {
     const skills = [
@@ -17,19 +17,30 @@ const About = () => {
     return (
         <section id="about" className="py-20">
             <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, x: -100 }}
+                whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.5 }}
-                className="max-w-3xl mx-auto"
+                transition={{ duration: 0.7 }}
+                className="grid md:grid-cols-2 gap-12 items-center"
             >
-                <h2 className="flex items-center text-2xl md:text-3xl font-bold text-slate-200 mb-8">
-                    <span className="text-teal-400 mr-2">01.</span> About Me
-                    <span className="ml-4 h-px bg-navy-700 flex-grow max-w-xs"></span>
-                </h2>
+                <div className="relative group md:order-2 max-w-sm mx-auto">
+                    <div className="absolute inset-0 border-2 border-teal-400 rounded-lg translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                    <div className="relative bg-navy-700 rounded-lg overflow-hidden aspect-[9/16] glass-card">
+                        <img
+                            src={profileImg}
+                            alt="Noman Shahid"
+                            className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0"
+                        />
+                    </div>
+                </div>
 
-                <div className="grid md:grid-cols-3 gap-10 text-slate-400">
-                    <div className="md:col-span-2 space-y-4">
+                <div className="md:order-1">
+                    <h2 className="flex items-center text-2xl md:text-3xl font-bold text-slate-200 mb-8">
+                        <span className="text-teal-400 mr-2">01.</span> About Me
+                        <span className="ml-4 h-px bg-navy-700 flex-grow max-w-xs"></span>
+                    </h2>
+
+                    <div className="space-y-4 text-slate-400">
                         <p>
                             Embarking on a Bachelor's in Artificial Intelligence is an exciting step towards a promising future in this cutting-edge field. With an insatiable passion for AI, I am determined to delve deeper into its complexities, unraveling the mysteries that drive technological innovation.
                         </p>
@@ -46,17 +57,6 @@ const About = () => {
                                 </li>
                             ))}
                         </ul>
-                    </div>
-
-                    <div className="relative group">
-                        <div className="absolute inset-0 border-2 border-teal-400 rounded-lg translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
-                        <div className="relative bg-navy-700 rounded-lg overflow-hidden aspect-square glass-card">
-                            <img
-                                src={profileImg}
-                                alt="Noman Shahid"
-                                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-300 grayscale hover:grayscale-0"
-                            />
-                        </div>
                     </div>
                 </div>
             </motion.div>

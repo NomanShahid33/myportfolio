@@ -32,7 +32,7 @@ const Navbar = () => {
                         <Github size={20} />
                     </a>
                     <a
-                        href="https://linkedin.com/in/nomanshahid33"
+                        href="https://www.linkedin.com/in/nomanshahid33?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-slate-400 hover:text-teal-400 transition-colors px-2"

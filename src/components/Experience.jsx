@@ -40,7 +40,14 @@ const Experience = () => {
 
                 <div className="space-y-12">
                     {jobs.map((job, index) => (
-                        <div key={index} className="relative pl-8 border-l border-navy-700">
+                        <motion.div
+                            key={index}
+                            initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
+                            whileInView={{ opacity: 1, x: 0 }}
+                            viewport={{ once: true, margin: "-100px" }}
+                            transition={{ duration: 0.5, delay: index * 0.2 }}
+                            className="relative pl-8 border-l border-navy-700"
+                        >
                             <span className="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-teal-400"></span>
                             <h3 className="text-xl font-bold text-slate-200">
                                 {job.role} <span className="text-teal-400">@ {job.company}</span>
@@ -54,7 +61,7 @@ const Experience = () => {
                                     </li>
                                 ))}
                             </ul>
-                        </div>
+                        </motion.div>
                     ))}
                 </div>
             </motion.div>
